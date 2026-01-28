@@ -1,5 +1,5 @@
 {
-  "name": "@jrmc/adonis-mcp",
+  "name": "@iflow-mcp/batosai_adonis-mcp",
   "version": "1.0.0-beta.5",
   "keywords": [
     "adonisjs",
@@ -12,6 +12,9 @@
   "description": "AdonisJS MCP - MCP server for your AdonisJS applications.",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "iflow-mcp-batosai-adonis-mcp": "./build/standalone_server.js"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/batosai/adonis-mcp.git"
